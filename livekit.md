@@ -20,4 +20,5 @@ graph TD;
   
 - 调试client sdk module： 先要在sdk，yarn build，然后https://classic.yarnpkg.com/en/docs/cli/link
 - client sdk里面的log 打不出来文件名 显示` installhook.js`
+
   原因是装了react chrome插件，停了就好了 😢 
