@@ -16,6 +16,16 @@ graph TD;
 
 ```
 
+# 本地编译
+
+- config.yaml是k8s里的ingress部分，拿过来就行
+- `usr/local/bin`执行`ln /home/jinlei/gocodes/src/ingress/main ./ingress -s`
+- `GST_DEBUG="*:4"  ./main -config=config.yaml`
+
+# gst调试自己的编码器
+
+- gst库在，直接挪过去就好使`/usr/lib/x86_64-linux-gnu/gstreamer-1.0`
+
 # react
   
 - 调试client sdk module： 先要在sdk，yarn build，然后https://classic.yarnpkg.com/en/docs/cli/link
